@@ -12,7 +12,7 @@ export function HeroSection() {
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: `url('https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-tIn2SYeXNE4VcqvvOjHbmNwvWqtLqa.png')`,
+          backgroundImage: `url('/divina.jpeg')`,
         }}
       >
         {/* Overlay */}
@@ -48,7 +48,7 @@ export function HeroSection() {
           >
             Cozinha italiana
             <br />
-            <span className="text-secondary">autêntica</span>
+            <span className="text-accent">autêntica</span>
           </motion.h1>
 
           {/* Subheadline */}
